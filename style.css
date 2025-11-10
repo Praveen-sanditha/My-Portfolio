@@ -13,3 +13,69 @@
     color: slateblue;
 
 }
+.navbar {
+  background-color: #ffffffaa;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.navbar-brand {
+  color: rgb(0, 187, 255);
+  font-weight: bold;
+}
+.nav-link {
+  color: rgb(0, 187, 255);
+}
+.nav-link:hover {
+  text-shadow: 0 0 8px rgb(0, 187, 255);
+}
+html {
+  scroll-behavior: smooth;
+}
+.header {
+  width: 100%;
+  background-color: rgba(127, 123, 123, 0.452);
+  padding: 20px 0; 
+  text-align: center;
+}
+.boxtype{
+    margin: 40px auto;
+    width: 85%;
+    background-color: #ffffffaa;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+}
+footer{
+    background-color: #ffffffaa;
+    color: rgba(23, 13, 211, 0.993);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.socialicons {
+  margin-top: 10px;
+}
+
+.socialicons a {
+  color: rgba(23, 13, 211, 0.993);
+  font-size: 1.6rem;
+  margin: 0 10px;
+  text-decoration: none;
+  
+}
+
+.socialicons a:hover {
+  text-shadow: 0 0 15px rgba(23, 13, 211, 0.993), 0 0 30px rgba(23, 13, 211, 0.993);
+  transform: scale(1.2);
+}
+footer p {
+  margin: 5px 0;
+}
+
+footer .socialicons {
+  margin-top: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
